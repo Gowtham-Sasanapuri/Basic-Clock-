@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    select {
+        color: black;
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        background-image: url("https://openclipart.org/image/800px/278872");
+        background-repeat: no-repeat;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        font-family: 'Courier New', Courier, monospace;
+        background-color: cadetblue;
+    }
+
+    .mobile {
+        margin-top: 00px;
+    }
+
+    .features {
+        padding: 5px;
+        size: 10px;
+        margin: 10px;
+        margin-left: 60px;
+        width: 200px;
+    }
+
+    .pr_box {
+        background-color: black;
+        margin-bottom: -50px;
+        border: none;
+        height: 90px;
+        width: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+
+    }
+
+    #res_btn {
+        width: 100%;
+        height: 50px;
+        font-size: 1.5em;
+        border-radius: 24px;
+        background-color: black;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <div class="mobile">
+        <h2 style="text-align: center;font-family: 'Courier New', Courier, monospace;color:white;">Mobile Price
+            Predictor</h1>
+
+            <form method="post" id="mb_features" action="/">
+                <select class="features" name="brand" id="_brand" required>
+                    <option value="" selected disabled>Select a Brand</option>
+                    <option value="oneplus">Oneplus</option>
+                    <option value="xiaomi">Xiaomi</option>
+                    <option value="oppo">Oppo</option>
+                    <option value="iqoo">Iqoo</option>
+                    <option value="moto">Motorola</option>
+                    <option value="realme">Realme</option>
+                    <option value="poco">Poco</option>
+                    <option value="vivo">Vivo</option>
+                    <option value="infinix">Infinix</option>
+                    <option value="apple">Apple</option>
+                    <option value="samsung">Samsung</option>
+                    <option value="tecno">Tecno</option>
+                    <option value="lava">Lava</option>
+                    <option value="ikall">Ikall</option>
+                    <option value="nokia">Nokia</option>
+                    <option value="asus">Asus</option>
+                    <option value="Other">Other</option>
+                </select><br>
+                <select class="features" name="processor" id="_processor" required>
+                    <option value="" selected disabled>Select a processor</option>
+                    <option value="mediatek">Mediatek</option>
+                    <option value="quad">Quad</option>
+                    <option value="samsung">Samsung</option>
+                    <option value="snapdragon">Snapdragon</option>
+                    <option value="spreadtrum">Spreadtrum</option>
+                    <option value="unisoc">Unisoc</option>
+                    <option value="Other">Other</option>
+                </select><br>
+                <select class="features" name="ram" id="_ram" required>
+                    <option value="" selected disabled>Select RAM(GB)</option>
+                    <option value="1.0">1GB</option>
+                    <option value="2.0">2GB</option>
+                    <option value="3.0">3GB</option>
+                    <option value="4.0">4GB</option>
+                    <option value="6.0">6GB</option>
+                    <option value="8.0">8GB</option>
+                    <option value="12.0">12GB</option>
+                    <option value="16.0">16GB</option>
+                </select><br>
+                <select class="features" name="internalmemory" id="_internalmemory" required>
+                    <option value="" selected disabled>Select ROM</option>
+                    <option value="2.0">2GB</option>
+                    <option value="4.0">4GB</option>
+                    <option value="8.0">8GB</option>
+                    <option value="16.0">16GB</option>
+                    <option value="32.0">32GB</option>
+                    <option value="64.0">64GB</option>
+                    <option value="128.0">128GB</option>
+                    <option value="256.0">256GB</option>
+                    <option value="512.0">512GB</option>
+                    <option value="1024.0">1024GB</option>
+                </select><br>
+                <select class="features" name="front_cam" id="_front_cam" required>
+                    <option value="" selected disabled>Select Front Camera(MP)</option>
+                    <option value="2.0">2MP</option>
+                    <option value="4.0">4MP</option>
+                    <option value="8.0">8MP</option>
+                    <option value="10.0">10MP</option>
+                    <option value="12.0">12MP</option>
+                    <option value="16.0">16MP</option>
+                    <option value="32.0">32MP</option>
+                    <option value="48.0">48MP</option>
+                    <option value="50.0">50MP</option>
+                    <option value="60.0">60MP</option>
+                </select><br>
+                <select class="features" name="rear_cam" id="_rear_cam" required>
+                    <option value="" selected disabled>Select Rear Camera(MP)</option>
+                    <option value="2.0">2MP</option>
+                    <option value="8.0">8MP</option>
+                    <option value="12.0">12MP</option>
+                    <option value="16.0">16MP</option>
+                    <option value="32.0">32MP</option>
+                    <option value="48.0">48MP</option>
+                    <option value="50.0">50MP</option>
+                    <option value="64.0">64MP</option>
+                    <option value="108.0">108MP</option>
+                    <option value="200.0">200MP</option>
+                </select><br>
+                <select class="features" name="battery" id="_battery" required>
+                    <option value="" selected disabled>Select Battery Capacity</option>
+                    <option value="1100">1100 mAh</option>
+                    <option value="2000">2000 mAh</option>
+                    <option value="3000">3000 mAh</option>
+                    <option value="4500">4500 mAh</option>
+                    <option value="5000">5000 mAh</option>
+                    <option value="5500">5500 mAh</option>
+                    <option value="6000">6000 mAh</option>
+                    <option value="10000">10000 mAh</option>
+                    <option value="13000">13000 mAh</option>
+                    <option value="15000">15000 mAh</option>
+                </select><br>
+                <h2 style="text-align:center;color: green;margin-top:50px">{{price_range}}</h2>
+            </form>
+    </div>
+    <div class="pr_box" style="border:1px solid white;">
+        <button type="submit" form="mb_features" id="res_btn">Predict</button>
+    </div>
+
+</body>
+
+</html>
